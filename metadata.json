@@ -1,0 +1,6 @@
+{
+  "name": "Zayrah",
+  "description": "Zyrahh - Where Style Meets Streets. A modern multi-vendor marketplace platform connecting customers with local bazaars and physical/online shops across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

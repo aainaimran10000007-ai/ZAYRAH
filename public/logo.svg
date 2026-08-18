@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="100%" height="100%">
+  <!-- Background is transparent for versatile rendering -->
+  
+  <g transform="translate(500, 500)">
+    <!-- ========================================================= -->
+    <!-- 1. BOTANICAL LEAF EMBLEM (Above 'r' and 'a')              -->
+    <!-- Positioned above the text with precise organic curves     -->
+    <!-- ========================================================= -->
+    <g transform="translate(48, -160)">
+      <!-- Soft Blush/Pink Horizontal Swoosh Petal (Pointing Left) -->
+      <path 
+        d="M -150 78 C -90 40, -10 38, 70 78 C 20 105, -70 108, -150 78 Z" 
+        fill="#F8B6AF" 
+      />
+
+      <!-- Left Emerald Leaf (Curving Upwards & Left) -->
+      <path 
+        d="M -80 35 C -105 -25, -55 -80, -35 -105 C -25 -55, -45 5, -80 35 Z" 
+        fill="#0D5C50" 
+      />
+
+      <!-- Middle Tallest Emerald Leaf (Rising Vertically with Right Tip) -->
+      <path 
+        d="M -20 78 C -40 -5, -15 -85, 20 -115 C 32 -40, 10 35, -20 78 Z" 
+        fill="#0D5C50" 
+      />
+
+      <!-- Right Emerald Leaf (Sweeping Gracefully to the Right) -->
+      <path 
+        d="M 2 50 C 35 15, 75 -20, 115 -35 C 92 15, 60 55, 2 50 Z" 
+        fill="#0D5C50" 
+      />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- 2. "Zyrahh" WORDMARK                                      -->
+    <!-- Clean, bold geometric letterforms matching uploaded logo  -->
+    <!-- ========================================================= -->
+    <text 
+      x="0" 
+      y="80" 
+      text-anchor="middle" 
+      fill="#232323" 
+      font-family="'Plus Jakarta Sans', 'Inter', 'Montserrat', -apple-system, sans-serif" 
+      font-weight="900" 
+      font-size="210" 
+      letter-spacing="-0.04em"
+    >Zyrahh</text>
+
+    <!-- ========================================================= -->
+    <!-- 3. "WHERE STYLE MEETS STREETS" TAGLINE                   -->
+    <!-- High-spaced uppercase subline                             -->
+    <!-- ========================================================= -->
+    <text 
+      x="0" 
+      y="180" 
+      text-anchor="middle" 
+      fill="#1A1A1A" 
+      font-family="'Plus Jakarta Sans', 'Inter', sans-serif" 
+      font-weight="600" 
+      font-size="25" 
+      letter-spacing="0.48em"
+    >WHERE STYLE MEETS STREETS</text>
+  </g>
+</svg>
